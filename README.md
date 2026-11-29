@@ -1,5 +1,5 @@
 <h1 align="center">Md. Tanvirul Islam Tusher</h1>
-<h3 align="center">Technical Lead & Sr. Web Developer · Dhaka, Bangladesh</h3>
+<h3 align="center">Laravel & AI Automation Developer · Technical Lead · Dhaka, Bangladesh</h3>
 
 <p align="center">
   Building for the web since September 2012.<br>
@@ -10,16 +10,18 @@
 
 ### What I build
 
-- **SMM panel websites.** 65+ shipped since 2023, around 45 of them for the South Korean
-  market. PerfectPanel, Rental Panel and custom scripts, hand-coded on Bootstrap 5+ and
-  delivered as editable source: HTML and Twig templates, CSS, JavaScript. Nothing locked
-  or obfuscated.
-- **Laravel and CodeIgniter applications.** Including a custom SMM panel platform written
-  from scratch and deployed three times, and 800+ restaurant websites built on a
-  CodeIgniter platform at ChefOnline between 2016 and 2021.
-- **Technical and on-page SEO.** Audits, Core Web Vitals, structured data, crawlability.
-  Panel developers generally do not do SEO and SEO specialists do not know panel scripts.
-  I do both, which is the whole point.
+- **Custom Laravel web applications.** Database design, admin dashboards, REST APIs,
+  payment and SMS integrations. Including my own SMM panel platform, written from scratch
+  and deployed three times, and 800+ restaurant websites built on a CodeIgniter platform
+  at ChefOnline between 2016 and 2021.
+- **Laravel e-commerce stores.** Storefront, checkout, mobile-first admin, SMS/OTP,
+  courier booking, Meta Pixel and Conversions API.
+- **AI agents and workflow automation.** Custom agents that take repetitive work off a
+  team's plate, with human review where it matters.
+- **Technical and on-page SEO.** Audits, Core Web Vitals, structured data, crawlability,
+  built into the code from day one rather than bolted on later.
+- **SMM panel websites.** 65+ shipped since 2023, around 45 for the South Korean market.
+  PerfectPanel, Rental Panel and custom scripts, delivered as editable source.
 
 ### Currently
 
